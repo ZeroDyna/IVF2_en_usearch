@@ -1,0 +1,6 @@
+*.hdf5
+*.fvecs
+*.ivecs
+USearch/.git_original/
+usearch_original/
+.git_viejo/
